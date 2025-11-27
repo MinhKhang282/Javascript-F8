@@ -960,3 +960,31 @@ console.log(user.fullName);
 user.fullName = "Tran Van B";
 console.log(user.fullName);
 console.log("------------------------------------");
+
+// ====================================================================
+
+// Built-in Javascript Constructors
+
+// Prototype chain
+
+function Character1(name) {
+    this.name = name;
+}
+
+Character1.prototype.sayHi = function () {
+    console.log(`Hello, my name is ${this.name}`);
+};
+
+console.log(Character1.prototype);
+// console.log(Character1.prototype.constructor === Character1);
+// console.dir(Character1);
+const tom1 = new Character1("Tom");
+
+console.log(tom1);
+// console.log(tom1.__proto__ === Character1.prototype);
+console.log(tom1.__proto__);
+// console.log(tom1.__proto__.constructor === Character1);
+const num = new Number(123);
+
+console.log(Object.getPrototypeOf(num));
+console.log("------------------------------------");
